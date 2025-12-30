@@ -1,0 +1,25 @@
+.heading{
+    color: red;
+    background-color:yellow ;
+}
+#heading{
+    color: green;
+    padding: 25px 20px;
+    height: 100px;
+    width: 100px;
+    display: block;
+    margin: 0 auto;
+    background-color: rgb(17, 0, 255) ;
+}
+
+#myid{
+    background-color:aqua;
+    display:block;
+    margin: 0 auto     
+    
+ 
+ 
+}
+body{
+    background: pink;
+}

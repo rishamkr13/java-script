@@ -1,0 +1,21 @@
+div{
+    background-color: blue;
+    color: pink;
+    height: 100px;
+    width: 100px;
+    border: 5px solid black;
+}
+#change{
+    height:50px;
+    width:75px;
+    border-radius: 50%;
+    border: 1px solid black;
+    background-color: pink;
+    cursor:pointer;
+
+
+    /* this is used to fixed the button on the right top corner */
+    position:fixed;  
+    top:20px;
+    right:23px;
+}
